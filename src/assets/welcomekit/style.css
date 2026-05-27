@@ -1,0 +1,485 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.wrapper {
+	/* background: #e6f1fa; */
+}
+.main {
+	height: 100vh;
+	display: flex;
+	width: 100%;
+}
+
+.main_image {
+	width: 50%;
+}
+.main_image img {
+	width: 100%;
+	height: 100vh;
+}
+.main_content {
+	width: 50%;
+	background-image: url('./images/bg1.png');
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.heading {
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+	color: #192a5a;
+	line-height: 2.5rem;
+	margin-top: 10px;
+	font-size: 40px;
+}
+
+.heading_page2 {
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+	color: #192a5a;
+	line-height: 2.5rem;
+	margin-top: 10px;
+	font-size: 60px;
+	padding-left: 20px;
+}
+.main_para {
+	margin-top: 20px;
+	font-size: 24px;
+	color: #4c9af3;
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+}
+
+.main_bottom_head {
+	margin-top: 130px;
+	color: #00384d;
+	font-size: 30px;
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+	line-height: 3.5rem;
+}
+
+.main_para_page2 {
+	padding-left: 30px;
+	padding-top: 30px;
+	font-size: 28px;
+	color: #4c9af3;
+}
+
+.main_inner_content {
+	margin: 100px 0px 0px 100px;
+}
+
+.page_two {
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+}
+
+.page_two_main_heading h2 {
+	font-size: 40px;
+}
+
+.page_two_header {
+	background: #e6f1fa;
+	padding: 30px;
+}
+.page_two_header_subhead {
+	display: flex;
+	padding-top: 20px;
+}
+.heads_heading {
+	border-top: 1px solid black;
+	padding-top: 20px;
+}
+.page_two_image_head {
+	padding-top: 20px;
+}
+.page_two_content {
+	padding: 20px 40px 0 40px;
+}
+.page_two_content p {
+	font-size: 28px;
+}
+.page_two_content a {
+	color: #42b4be;
+	text-decoration: none;
+	font-size: 30px;
+	font-weight: 700;
+	display: block;
+}
+.page_three {
+	width: 100%;
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+	background: #f9fafb;
+}
+.page_three_main {
+	display: flex;
+	flex-direction: column;
+}
+.page_three_image {
+	display: flex;
+	justify-content: flex-end;
+	padding-top: 30px;
+	padding-right: 30px;
+}
+.page_three_products {
+	display: flex;
+	padding-left: 40px;
+	padding-right: 40px;
+	background: #f9fafb;
+}
+.single_data {
+	width: 60%;
+	margin: 60px;
+}
+
+.single_data h1 {
+	text-align: center;
+	border-radius: 10px;
+	padding: 20px;
+	margin-bottom: 40px;
+}
+.single_data_image {
+	display: flex;
+	justify-content: center;
+	margin-bottom: 20px;
+}
+.single_data_para {
+	font-size: 20px;
+	padding: 20px;
+	text-align: center;
+}
+
+.page_three_footer {
+	background: #f9fafb;
+	display: flex;
+	justify-content: flex-end;
+	padding: 10px;
+	width: 100%;
+}
+
+.page_three_footer a {
+	color: #42b4be;
+	text-decoration: none;
+}
+.page_four {
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+}
+.page_four_header {
+	background-color: #1d2f48;
+	color: #fff;
+	padding: 20px;
+	position: relative;
+}
+
+.page_four_header p {
+	display: flex;
+	justify-content: flex-end;
+	font-size: 30px;
+}
+
+.page_four_header_sub {
+	position: absolute;
+	left: 0;
+	display: flex;
+	background-color: #42b4be;
+	width: 400px;
+	border-radius: 0px 20px 20px 0px;
+	padding: 10px;
+}
+
+.page_four_content {
+	margin-top: 100px;
+	display: flex;
+	justify-content: space-between;
+	width: 95%;
+	margin: 100px auto 0 auto;
+}
+
+.page_four_content p {
+	font-size: 30px;
+	color: #42b4be;
+	font-weight: 700;
+}
+.page_four_first_content {
+	display: flex;
+}
+.page_four_first_text {
+	display: flex;
+	padding-left: 30px;
+}
+
+.page_four_first_text p {
+	font-size: 20px;
+	margin-top: 30px;
+	padding-left: 30px;
+}
+
+.page_four_footer {
+	display: flex;
+	justify-content: flex-end;
+	padding-right: 30px;
+}
+
+.page_five {
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+	background-image: url('./images/bg2.png');
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.page_five_content {
+	width: 60%;
+	margin: 0px auto;
+}
+.page_five_content_sub,
+.page_five_content_sub_one {
+	display: flex;
+}
+
+.page_five_content_sub div {
+	background-color: #42b4be;
+	margin: 20px;
+	padding: 30px;
+	font-weight: bold;
+	width: 300px;
+	font-size: 18px;
+	border-radius: 15px;
+	text-align: center;
+	height: 150px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.page_five_content_sub_one div {
+	background-color: #0d2150;
+	margin: 20px;
+	padding: 30px;
+	font-weight: bold;
+	width: 300px;
+	font-size: 18px;
+	border-radius: 15px;
+	text-align: center;
+	height: 150px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: #fff;
+}
+
+.page_six {
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+}
+
+.page_six_content {
+	display: flex;
+	margin-top: 100px;
+}
+
+.page_six_left {
+	width: 50%;
+}
+
+.page_six_right {
+	width: 50%;
+}
+
+.page_six_left div,
+.page_six_right div {
+	display: flex;
+}
+
+.page_six_data {
+	margin-top: 10px;
+	font-size: 26px;
+	padding: 20px;
+}
+
+.page_six_right .page_six_data {
+	color: #42b4be;
+}
+
+.page-10 {
+	height: 100vh;
+	overflow: hidden;
+	background-color: #e6f1fa;
+}
+.page-10 > img {
+	object-fit: cover;
+	max-height: 65%;
+	width: 100%;
+}
+
+.page-10-wrapper {
+	display: flex;
+	height: 35%;
+}
+.page-10-left {
+	display: flex;
+	flex-direction: column;
+	/* justify-content: center; */
+	align-items: center;
+	width: 60%;
+}
+.page-10-left > span:first-child {
+	color: #42b4be;
+}
+.page-10-left > h3 {
+	margin-bottom: 40px;
+	margin-top: 10px;
+}
+.page-10-right {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.page-10-right > span {
+	margin-top: 15px;
+	margin-bottom: 5px;
+}
+.page-09,
+.page-08,
+.page-07 {
+	height: 100vh;
+	overflow: hidden;
+	background-color: #f9fafb;
+	padding: 0px 40px;
+}
+.page-09-header {
+	text-align: center;
+	color: #42b4be;
+	padding: 20px 0px;
+}
+.page-09-header > img {
+	/* float: right; */
+	position: absolute;
+	right: 20px;
+}
+.page-09-wrapper {
+	display: flex;
+	justify-content: space-between;
+	gap: 50px;
+	padding: 0px 50px;
+	margin-top: 100px;
+}
+.page-09-wrapper > div {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	justify-content: center;
+	align-items: center;
+}
+.page-09-wrapper > div > img {
+	width: min-content;
+	align-self: center;
+}
+.page-09-wrapper > div > span {
+	color: #42b4be;
+	margin-top: 30px;
+	margin-bottom: 15px;
+}
+.page-09-wrapper > div > p {
+	margin-top: 0px;
+}
+.page-08-wrapper {
+	display: flex;
+	/* justify-content: space-between; */
+	gap: 50px;
+	margin-top: 100px;
+}
+.page-08 {
+	text-align: center;
+}
+.page-08 > span {
+	font-size: xx-large;
+}
+.page-08-wrapper > div {
+	max-width: 50%;
+	display: flex;
+	flex-direction: column;
+	gap: 50px;
+	padding: 0px 40px;
+}
+.page-08-wrapper > div > p {
+	font-weight: bold;
+}
+.page-08-wrapper > div > div {
+	font-weight: bold;
+	color: #42b4be;
+}
+.page-08-wrapper > div > img {
+	width: max-content;
+	align-self: center;
+}
+.page-07-wrapper {
+	display: flex;
+	padding: 0px 60px;
+	gap: 100px;
+	margin-top: 100px;
+}
+.page-07-wrapper > div {
+	display: flex;
+	flex-direction: column;
+}
+.page-07-wrapper > div > div {
+	color: #42b4be;
+}
+.header span {
+	font-size: 40px;
+}
+.header {
+	text-align: center;
+}
+.page-07-wrapper ul {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+.page-07 {
+	background-image: url('./images/bg_7.png');
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+.page_seven_head {
+	font-size: 18px;
+	margin-bottom: 10px;
+	margin-top: 10px;
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+}
+
+.page_seven_para {
+	font-size: 18px;
+}
+
+.page-09-header span,
+.page-07 .header {
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+}
+
+.page-08,
+.page-09,
+.page-10 {
+	font-family: 'Martel Sans', sans-serif;
+	font-family: 'Poppins', sans-serif;
+}
+
+.page-10-head {
+	color: #42b4be;
+	font-weight: bold;
+}
+
+.page-10 a {
+	text-decoration: none;
+	color: #080808;
+}

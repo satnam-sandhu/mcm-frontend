@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="shortcut icon" href="%PUBLIC_URL%/favicon.ico" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" content="#000000" />
+		<meta name="description" content="MCP" />
+		<!-- <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" /> -->
+		<!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+		<link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png" />
+		<link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png" />
+		<link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png" />
+		<link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png" />
+		<link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png" />
+		<link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png" />
+		<link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png" />
+		<link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png" />
+		<link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192x192.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+		<link rel="manifest" href="/manifest.json" />
+		<meta name="msapplication-TileColor" content="#ffffff" />
+		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
+		<meta name="theme-color" content="#ffffff" />
+
+		<meta name="referrer" content="origin" />
+		<meta name="referrer" content="strict-origin-when-cross-origin" />
+		<!-- <meta
+			name="google-signin-client_id"
+			content="50341216874-dilua91lg0dkvhbs4ko2kmo7je7rcu96.apps.googleusercontent.com"
+		/> -->
+
+		<meta name="google-signin-client_id" content="{proccess.env.REACT_APP_GOOGLE_APP_ID}" />
+
+		<!--
+      Notice the use of %PUBLIC_URL% in the tags above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+		<title>MCP</title>
+
+		<!-- Outseta Configuration -->
+		<script src="https://apis.google.com/js/api:client.js"></script>
+		<script>
+			let organizationVerticalCode = new URLSearchParams(window.location.search).get(
+				'organizationVerticalCode'
+			);
+			let email = new URLSearchParams(window.location.search).get('email');
+			let organization = new URLSearchParams(window.location.search).get('organization');
+			let organizationVertical = new URLSearchParams(window.location.search).get(
+				'organizationVertical'
+			);
+			let firstName = new URLSearchParams(window.location.search).get('firstName');
+			let lastName = new URLSearchParams(window.location.search).get('lastName');
+
+			let connection = new URLSearchParams(window.location.search).get('connection');
+			let invitationToken = new URLSearchParams(window.location.search).get(
+				'invitationToken'
+			);
+			let isInvited = new URLSearchParams(window.location.search).get('invite');
+
+			let codeCoachee = new URLSearchParams(window.location.search).get('codeCoachee');
+
+			let environmentName = '%REACT_APP_ENV_HOST%';
+			let domain = '%REACT_APP_OUTSETA_DOMAIN%';
+			let planId = `%REACT_APP_OUTSETA_PLAN_ID%`;
+			// let planId =
+			// 	environmentName === 'https://app.mycoachingplace.com' ? 'B9lx3798' : 'zWZL6bQp';
+
+			let redirectUrl = new URLSearchParams(window.location.search).get('redirectUrl');
+
+			const translations = {
+				en: {
+					Labels: {
+						SignUp: 'Sign up with email',
+						AlmostDone: 'Check your email',
+						RegistrationCompleteConfirmEmail:
+							'We’ve sent you a verification email to <strong>{{personEmail}}</strong>.<br/><br/>Didn’t get the email? Check your spam folder',
+					},
+				},
+			};
+
+			var coach_signup_options = {
+				domain,
+				/* Vital setting for a single page application */
+				monitorDom: true,
+				/* Do not load the nocode module */
+				load: 'auth,profile',
+				auth: {
+					id: 'coach_signup_embed',
+					mode: 'embed',
+					selector: '#coach-signup-embed',
+					widgetMode: 'register',
+					planUid: planId,
+					planPaymentTerm: 'month',
+					skipPlanOptions: true,
+					authenticationCallbackUrl: `${environmentName}/register/continue?type=coach&via_google=true`,
+					registrationConfirmationUrl: `${environmentName}/register/continue?type=coach`,
+				},
+				translations,
+			};
+
+			var client_signup_options = {
+				domain,
+				/* Vital setting for a single page application */
+				monitorDom: true,
+				/* Do not load the nocode module */
+				load: 'auth,profile',
+				auth: {
+					id: 'client_signup_embed',
+					mode: 'embed',
+					selector: '#client-signup-embed',
+					widgetMode: 'register',
+					planUid: planId,
+					planPaymentTerm: 'month',
+					skipPlanOptions: true,
+					authenticationCallbackUrl: `${environmentName}/register/continue?type=coachee&via_google=true&organizationVerticalCode=${organizationVerticalCode}&organization=${organization}&organizationVertical=${organizationVertical}&firstName=${firstName}&lastName=${lastName}`,
+					registrationConfirmationUrl: `${environmentName}/register/continue?type=coachee&organizationVerticalCode=${organizationVerticalCode}&organization=${organization}&organizationVertical=${organizationVertical}&firstName=${firstName}&lastName=${lastName}`,
+				},
+				translations,
+			};
+
+			if (connection) {
+				client_signup_options = {
+					...client_signup_options,
+					auth: {
+						...client_signup_options?.auth,
+						authenticationCallbackUrl: `${environmentName}/register/continue?type=coachee&via_google=true&connection=${connection}&firstName=${firstName}&lastName=${lastName}`,
+						registrationConfirmationUrl: `${environmentName}/register/continue?type=coachee&firstName=${firstName}&lastName=${lastName}&invitationToken=${invitationToken}&connection=${connection}`,
+					},
+				};
+			}
+
+			//Without coachee assigned in organization code
+			if (codeCoachee) {
+				client_signup_options = {
+					...client_signup_options,
+					auth: {
+						...client_signup_options?.auth,
+						authenticationCallbackUrl: `${environmentName}/register/continue?type=coachee&via_google=true&organizationVerticalCode=${organizationVerticalCode}&organization=${organization}&organizationVertical=${organizationVertical}&codeCoachee=${codeCoachee}`,
+						registrationConfirmationUrl: `${environmentName}/register/continue?type=coachee&organizationVerticalCode=${organizationVerticalCode}&organization=${organization}&organizationVertical=${organizationVertical}&codeCoachee=${codeCoachee}`,
+					},
+				};
+			}
+
+			if (email) {
+				client_signup_options = {
+					...client_signup_options,
+					auth: {
+						...client_signup_options?.auth,
+						registrationDefaults: {
+							Person: {
+								Email: email,
+							},
+						},
+					},
+				};
+			}
+
+			var login_options = {
+				domain,
+				/* Vital setting for a single page application */
+				monitorDom: true,
+				/* Do not load the nocode module */
+				load: 'auth,profile',
+				auth: {
+					id: 'login_embed',
+					mode: 'embed',
+					selector: '#login-embed',
+					authenticationCallbackUrl: `${environmentName}/login/continue?via_google=true&page=login${
+						redirectUrl ? `&redirectUrl=${redirectUrl}` : ''
+					}`,
+					registrationConfirmationUrl: `${environmentName}/login/continue${
+						redirectUrl ? `&redirectUrl=${redirectUrl}` : ''
+					}`,
+				},
+				translations,
+			};
+		</script>
+		<!-- Outseta External Script -->
+		<script
+			src="https://cdn.outseta.com/outseta.min.js"
+			data-options="coach_signup_options"
+		></script>
+
+		<script
+			src="https://cdn.outseta.com/outseta.min.js"
+			data-options="client_signup_options"
+		></script>
+
+		<script src="https://cdn.outseta.com/outseta.min.js" data-options="login_options"></script>
+
+		<!-- <script>
+			var o_options = {
+				domain,
+				load: 'chat',
+			};
+		</script>
+		<script src="https://cdn.outseta.com/outseta.min.js" data-options="o_options"></script> -->
+
+		<!-- <script>
+			window.fwSettings = {
+				widget_id: 1060000000465,
+			};
+			!(function () {
+				if ('function' != typeof window.FreshworksWidget) {
+					var n = function () {
+						n.q.push(arguments);
+					};
+					(n.q = []), (window.FreshworksWidget = n);
+				}
+			})();
+		</script>
+		<script
+			type="text/javascript"
+			src="https://ind-widget.freshworks.com/widgets/1060000000465.js"
+			async
+			defer
+		></script> -->
+	</head>
+
+	<body>
+		<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+		<script src="https://unpkg.com/quickblox@2.13.10/quickblox.min.js"></script> -->
+
+		<noscript>You need to enable JavaScript to run this app.</noscript>
+		<div id="root"></div>
+
+		<!--
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
+
+      You can add webfonts, meta tags, or analytics to this file.
+      The build step will place the bundled scripts into the <body> tag.
+
+      To begin the development, run `npm start` or `yarn start`.
+      To create a production bundle, use `npm run build` or `yarn build`.
+    --></body>
+</html>

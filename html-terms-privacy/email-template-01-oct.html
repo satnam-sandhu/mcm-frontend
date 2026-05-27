@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet" />
+</head>
+
+<body style="background-color: #f1f5f6">
+    <div style="
+        width: 100%;
+        height: 100%;
+        font-weight: 400;
+        background-color: #f1f5f6;
+        font-family: 'Poppins', sans-serif;
+      ">
+        <div style="
+          max-width: 440px;
+          width: auto;
+          height: 100%;
+          display: block;
+          margin: 0 auto;
+        ">
+            <div style="padding: 16px 0">
+                <a style="width: 58px; margin: 0 auto; display: block" target="_blank" href="#">
+                    <img src="https://ehuddle-dev.s3.us-east-2.amazonaws.com/templates/ehuddle-logo.png"
+                        alt="eHuddle" />
+                </a>
+                <div style="
+              color: #0c0442;
+              font-size: 20px;
+              font-weight: 600;
+              font-family: 'Poppins', sans-serif;
+              text-align: center;
+              margin: 42px auto;
+            ">
+                    <%= header %>
+                </div>
+                <div style="text-align: center; height: 125px">
+                    <img src="https://ehuddle-dev.s3.us-east-2.amazonaws.com/templates/email-letter.png"
+                        style="width: 138px; height: 125px" alt="new exercise icon" />
+                </div>
+                <div style="
+              width: 90%;
+              padding: 32px 16px;
+              background: #ffffff;
+              box-sizing: border-box;
+              margin: 26px auto 63px auto;
+              box-shadow: 0px 5px 17px rgba(0, 0, 0, 0.1);
+              border-radius: 6px;
+            ">
+                    <span style="
+                font-size: 14px;
+                font-weight: 400;
+                font-family: 'Poppins', sans-serif;
+              ">
+                        Hi <%= clientName %>,
+                    </span>
+                    <p style="
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 21px;
+                font-family: 'Poppins', sans-serif;
+                margin: 6px 0 16px 0;
+              ">
+                        <%= coachName %> has cancelled this session <%= title %>.
+                    </p>
+                    <p style="
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 21px;
+                font-family: 'Poppins', sans-serif;
+                margin: 6px 0 16px 0;
+              ">
+                        If you don't have an account in eHuddle,
+                        <b style="color: blue"></b>
+                        to sign up and view the event and its details
+                        <a href="<%= signupUrl %>" target="_blank">
+                            <button style="
+                  display: inline-block;
+                  width: auto;
+                  margin: 0 auto;
+                  font-size: 12px;
+                  padding: 12px 30px;
+                  color: #fff;
+                  font-weight: 600;
+                  text-align: center;
+                  border-radius: 7px;
+                  text-decoration: none;
+                  background: #1582a4;
+                  cursor: pointer;
+                  border: 0;
+                ">
+                                Click here
+                            </button>
+                        </a>
+                    </p>
+                    <p style="
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 21px;
+                font-family: 'Poppins', sans-serif;
+                margin: 6px 0 16px 0;
+              "></p>
+
+                    <p style="
+                font-size: 14px;
+                font-weight: 400;
+                font-family: 'Poppins', sans-serif;
+                margin: 0;
+              ">
+                        Regards,
+                    </p>
+                    <p style="
+                font-size: 14px;
+                font-weight: 400;
+                font-family: 'Poppins', sans-serif;
+                margin: 0;
+              ">
+                        eHuddle Team
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

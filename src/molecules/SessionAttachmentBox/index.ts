@@ -1,0 +1,1 @@
+export {SessionAttachmentBox as default} from './SessionAttachmentBox';

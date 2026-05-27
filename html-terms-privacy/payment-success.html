@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Payment Success</title>
+		<link rel="preconnect" href="https://fonts.gstatic.com" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+
+	<body style="background-color: #f1f5f6">
+		<div
+			style="
+				width: 100%;
+				height: 100%;
+				font-weight: 400;
+				background-color: #f1f5f6;
+				font-family: 'Poppins', sans-serif;
+			"
+		>
+			<div
+				style="
+					max-width: 440px;
+					width: auto;
+					height: 100%;
+					display: block;
+					margin: 0 auto;
+				"
+			>
+				<div style="padding: 16px 0">
+					<a
+						style="width: 58px; margin: 0 auto; display: block"
+						target="_blank"
+						href="#"
+					>
+						<img
+							src="https://ehuddle-dev.s3.us-east-2.amazonaws.com/templates/ehuddle-logo.png"
+							alt="eHuddle"
+						/>
+					</a>
+					<div
+						style="
+							color: #0c0442;
+							font-size: 20px;
+							font-weight: 600;
+							font-family: 'Poppins', sans-serif;
+							text-align: center;
+							margin: 42px auto;
+						"
+					>
+						Payment Success
+					</div>
+					<div style="text-align: center; height: 125px">
+						<img
+							src="https://ehuddle-dev.s3.us-east-2.amazonaws.com/templates/payment-success.png"
+							style="width: 138px; height: 125px"
+							alt="payment success"
+						/>
+					</div>
+					<div
+						style="
+							width: 90%;
+							padding: 32px 16px;
+							background: #ffffff;
+							box-sizing: border-box;
+							margin: 26px auto 63px auto;
+							box-shadow: 0px 5px 17px rgba(0, 0, 0, 0.1);
+							border-radius: 6px;
+						"
+					>
+						<span
+							style="
+								font-size: 14px;
+								font-weight: 400;
+								font-family: 'Poppins', sans-serif;
+							"
+						>
+							Hi <%= coachName %>,
+						</span>
+						<p
+							style="
+								font-size: 14px;
+								font-weight: 400;
+								line-height: 21px;
+								font-family: 'Poppins', sans-serif;
+								margin: 6px 0 16px 0;
+							"
+						>
+							Your payment was successful. Thank you for choosing
+							to be part of the eHuddle community.
+						</p>
+
+						<p
+							style="
+								font-size: 14px;
+								font-weight: 600;
+								line-height: 21px;
+								font-family: 'Poppins', sans-serif;
+								margin: 6px 0 16px 0;
+							"
+						>
+							Billing Period: <%= billingPeriod %><br />
+							Plan: <%= plan %> <br />
+							Transaction ID: <%= transactionId %><br />
+						</p>
+
+						<p
+							style="
+								font-size: 14px;
+								font-weight: 400;
+								line-height: 21px;
+								font-family: 'Poppins', sans-serif;
+								margin: 6px 0 16px 0;
+							"
+						>
+							If you have any question our team is here to help,
+							just contact hello@ehuddle.io.
+						</p>
+
+						<p
+							style="
+								font-size: 14px;
+								font-weight: 400;
+								line-height: 21px;
+								font-family: 'Poppins', sans-serif;
+								margin: 6px 0 16px 0;
+							"
+						></p>
+
+						<p
+							style="
+								font-size: 14px;
+								font-weight: 400;
+								font-family: 'Poppins', sans-serif;
+								margin: 0;
+							"
+						>
+							Regards,
+						</p>
+						<p
+							style="
+								font-size: 14px;
+								font-weight: 400;
+								font-family: 'Poppins', sans-serif;
+								margin: 0;
+							"
+						>
+							eHuddle Team
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
